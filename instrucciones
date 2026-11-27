@@ -1,0 +1,32 @@
+Montar el proyecto
+
+Necesitas tener Node.js 18 o superior instalado. Abre dos terminales.
+
+Terminal 1: backend
+
+cd backend
+npm install
+npm run seed
+npm run dev
+
+Debe aparecer ✅ Backend de Muebles Loayza corriendo en http://localhost:4000. Déjala abierta.
+
+Terminal 2: frontend
+
+cd frontend
+npm install
+npm run dev
+
+Abre en el navegador http://localhost:5173.
+
+npm run seed solo se corre la primera vez. Crea data.json con los usuarios y productos de ejemplo, y si lo repites borra todos los datos. Si ya tienes un data.json de antes, no lo corras y copia ese archivo dentro de backend/.
+
+Entrar al panel
+
+En la web pública, usa el botón "Ingresar como administrador" (o ve a http://localhost:5173/login).
+
+Rol	Correo	Contraseña
+Administrador	admin@mueblesloayza.com	Admin#2026!
+Vendedor	vendedor@mueblesloayza.com	Vendedor#2026!
+
+El administrador ve todo el panel: Productos con edición, Usuarios y Mensajes. El vendedor puede vender y consultar, pero no editar el catálogo ni ver Usuarios ni Mensajes.
